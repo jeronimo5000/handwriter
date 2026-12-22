@@ -140,9 +140,9 @@ plus the round caps where the font's tips are flatter.
 
 ## Hosted
 
-The built site is published at <https://andikleinke.github.io/handwriter/>
+The built site is published at <https://jeronimo5000.github.io/handwriter/>
 (GitHub Pages, from the `gh-pages` branch of
-<https://github.com/andikleinke/handwriter>). `npm run deploy` builds and
+<https://github.com/jeronimo5000/handwriter>). `npm run deploy` builds and
 publishes it. Everything runs in the browser there; only *Export movie*
 needs the local dev server on a Mac, because the frames are encoded with
 AVFoundation. Hand edits and the stroke cache live in the browser's own
