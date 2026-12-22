@@ -1,6 +1,6 @@
 #!/bin/sh
 # Build the site and publish dist/ to the gh-pages branch, which GitHub Pages
-# serves at https://andikleinke.github.io/handwriter/.
+# serves at https://jeronimo5000.github.io/handwriter/.
 #
 #   npm run deploy
 #
@@ -22,4 +22,4 @@ git commit -q -m "site $(git -C .. describe --tags --always)"
 git push -q -f origin gh-pages
 cd ..
 git worktree remove -f .gh-pages
-echo "published https://andikleinke.github.io/handwriter/"
+echo "published https://jeronimo5000.github.io/handwriter/"
