@@ -31,7 +31,7 @@ analysis:
   and the finished frame is the same renderer at full progress. The ribbon is
   filled as consistently wound triangles plus a disc per sample (a single
   edge polygon folded over itself on a tight hook and punched a hole), cached
-  as Path2D chunks per layout (0.15 ms a frame for "hello Kleinke").
+  as Path2D chunks per layout (about 0.15 ms per frame in one test layout).
 
 Built after an outside review of the junction problem (docs/AUDIT-2026-10-17.md
 and the reviewer's answer): what Apple's welcome animation starts from is
@@ -859,8 +859,8 @@ glyph instead, and `src/render/animator.js` plays it:
     helpers this was measured with.
   Late ink (pixels under a band that show more than 0.15 em later), same
   session, v0.19.0 → v0.20.0: Autography `J` 53 → 1, `L` 15 → 0, `t` 80 →
-  40, "hello" 357 → 314, "Kleinke" 652 → 450; Pinyon `z` 346 → 165, `b` 33
-  → 28, `o` 50 → 28, "hello" 628 → 392, "Kleinke" 2115 → 1659, "quick fox"
+  40, "hello" 357 → 314, a seven-letter test word 652 → 450; Pinyon `z` 346 → 165, `b` 33
+  → 28, `o` 50 → 28, "hello" 628 → 392, a seven-letter test word 2115 → 1659, "quick fox"
   1358 → 637.
 - **The strokes are drawn as vector bands; the map only fills in behind
   (v0.21.0).** However exactly the widths were chosen, the reveal was a
